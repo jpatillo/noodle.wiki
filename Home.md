@@ -1,4 +1,13 @@
-Welcome to the noodle wiki!
+Welcome to the Noodle wiki!
+
+This wiki will serve as both design document and documentation for the project.
+
+## Technologies
+
+-Raspberry Pi
+-MQTT
+-Ubuntu Server
+-C++
 
 ## Language Choice
 
